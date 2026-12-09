@@ -9,7 +9,7 @@ modelsummary::modelsummary(list("All 51" = m_all, "No DC (main)" = m_main)) #com
 
 # Dropping DC keeps both coefficients' signs and significance.
 # Unemployment effect roughly halves (1.14 to 0.59)
-# Income effect strengthens (0.041 to -0.059)
+# Income effect strengthens (-0.041 to -0.059)
 
 # Our main model omits DC because it compares a single urban city to entire states. It inflated unemployment's slope
 
