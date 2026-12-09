@@ -1,5 +1,5 @@
 library(tidyverse)
-states <- read_csv("C:/Users/Isaac/OneDrive/Desktop/Dev/r Development/project2/states.csv")
+states <- read_csv("C:/Users/Isaac/OneDrive/Desktop/Dev/r Development/project2/data/states.csv")
 glimpse(states)
 
 library(broom)
